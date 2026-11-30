@@ -1,0 +1,31 @@
+{
+  "name": "n0an-mods",
+  "owner": { "name": "Anton Novoselov", "url": "https://github.com/n0an" },
+  "description": "Claude Code mods by Anton Novoselov: small changes to Claude Code's own interface - panes, buttons, commands and status lines.",
+  "plugins": [
+    {
+      "name": "park",
+      "source": { "source": "github", "repo": "n0an/park" },
+      "description": "Park a thought mid-session with /park so it stays out of the conversation, then click it in the Parked pane to put it back in the prompt",
+      "version": "0.3.0"
+    },
+    {
+      "name": "pin",
+      "source": { "source": "github", "repo": "n0an/pin" },
+      "description": "Pin Claude's last reply with /pin: its items stay in a Pinned pane beside the chat, one click puts an item into the prompt",
+      "version": "0.1.0"
+    },
+    {
+      "name": "quote-reply",
+      "source": { "source": "github", "repo": "n0an/quote-reply" },
+      "description": "Select part of an answer, press Reply or run /reply, and it lands in your prompt as a quote to comment on",
+      "version": "0.1.0"
+    },
+    {
+      "name": "last-active",
+      "source": { "source": "github", "repo": "n0an/last-active" },
+      "description": "Shows the date and time of the session's last message under the prompt, so you know when you last talked to it",
+      "version": "0.1.0"
+    }
+  ]
+}
