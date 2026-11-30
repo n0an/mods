@@ -1,7 +1,9 @@
-# Mods
+<h1 align="center">Mods</h1>
 
-![Claude Code mods](https://img.shields.io/badge/Claude%20Code-mods-D97757.svg)
-![MIT License](https://img.shields.io/badge/license-MIT-lightgrey.svg)
+<p align="center">
+    <img src="https://img.shields.io/badge/Claude%20Code-mods-D97757.svg" alt="Claude Code mods" />
+    <img src="https://img.shields.io/badge/license-MIT-lightgrey.svg" alt="MIT License" />
+</p>
 
 A collection of Claude Code mods.
 
